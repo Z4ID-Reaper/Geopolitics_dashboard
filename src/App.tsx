@@ -1,12 +1,10 @@
-
 import './App.css'
+import AppRoutes from './routes/AppRoutes'
 
 function App() {
-
-
   return (
     <>
-        <h2>heee</h2>
+        <AppRoutes />
     </>
   )
 }
