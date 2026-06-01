@@ -4,7 +4,7 @@ import styles from "./Map.module.css";
 
 function SvgWorldMap() {
 
-  // useRef is necessary if you're using svg-pan-zoom in this way.
+  // useRef is necessary here because we need to get a reference to the actual SVG element in the DOM.
   // The reason is that svg-pan-zoom is a DOM library. It wants the actual <svg> element:
   // In React, you don't directly have access to DOM elements during rendering, so you use a ref:
   // svgRef.current is the actual DOM node
